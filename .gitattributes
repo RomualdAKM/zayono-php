@@ -1,0 +1,7 @@
+# Keep Packagist dist archives lean: dev-only files are excluded from
+# the zip Composer downloads (composer install still gets src/ + LICENSE).
+/tests export-ignore
+/docs export-ignore
+/phpunit.xml.dist export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore

@@ -4,12 +4,12 @@
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 [![PHP](https://img.shields.io/badge/php-%5E8.1-777BB4.svg?style=flat-square)](composer.json)
 
-Official PHP SDK for [Zayono](https://zayono.com) — the unified Mobile Money payment gateway for Africa.
+Official PHP SDK for [Zayono](https://zayono.com), the unified Mobile Money payment gateway for Africa.
 
 Wraps the Zayono REST API with authentication, automatic retries, idempotency, lazy pagination, typed exceptions, and webhook signature verification.
 
 - Package: [`zayono/zayono-php`](https://packagist.org/packages/zayono/zayono-php)
-- Source: [github.com/zayono/zayono-php](https://github.com/zayono/zayono-php)
+- Source: [github.com/RomualdAKM/zayono-php](https://github.com/RomualdAKM/zayono-php)
 - Documentation: [docs.zayono.com/sdks/php](https://docs.zayono.com/sdks/php)
 
 ## Requirements
@@ -186,7 +186,7 @@ try {
         echo "$field: ", implode(', ', $messages), PHP_EOL;
     }
 } catch (AuthenticationException $e) {
-    // 401 — key revoked / wrong / expired
+    // 401: key revoked / wrong / expired
 } catch (RateLimitException $e) {
     sleep($e->retryAfter ?? 1);
 } catch (ResourceNotFoundException $e) {
@@ -200,9 +200,9 @@ try {
 
 Every exception exposes:
 
-- `getStatusCode(): ?int` — HTTP status (when applicable)
-- `getErrors(): ?array` — server-side `errors` envelope field
-- `getRequestId(): ?string` — `X-Request-Id` header value for support tickets
+- `getStatusCode(): ?int`: HTTP status (when applicable)
+- `getErrors(): ?array`: server-side `errors` envelope field
+- `getRequestId(): ?string`: `X-Request-Id` header value for support tickets
 
 ## Logging
 

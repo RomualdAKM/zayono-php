@@ -10,7 +10,7 @@
         "payment-gateway",
         "sdk"
     ],
-    "homepage": "https://github.com/zayono/zayono-php",
+    "homepage": "https://github.com/RomualdAKM/zayono-php",
     "license": "MIT",
     "authors": [
         {
@@ -20,8 +20,8 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/zayono/zayono-php/issues",
-        "source": "https://github.com/zayono/zayono-php",
+        "issues": "https://github.com/RomualdAKM/zayono-php/issues",
+        "source": "https://github.com/RomualdAKM/zayono-php",
         "docs": "https://docs.zayono.com/sdks/php"
     },
     "require": {
@@ -51,6 +51,23 @@
     },
     "config": {
         "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "archive": {
+        "exclude": [
+            "/vendor",
+            "/tests",
+            "/docs",
+            "/.phpunit.cache",
+            "/phpunit.xml.dist",
+            "/composer.lock",
+            "/.gitignore",
+            "/.gitattributes"
+        ]
     },
     "minimum-stability": "stable",
     "prefer-stable": true
