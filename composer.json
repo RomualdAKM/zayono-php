@@ -1,0 +1,57 @@
+{
+    "name": "zayono/zayono-php",
+    "description": "Official PHP SDK for the Zayono unified Mobile Money payment gateway.",
+    "type": "library",
+    "keywords": [
+        "zayono",
+        "payments",
+        "mobile-money",
+        "africa",
+        "payment-gateway",
+        "sdk"
+    ],
+    "homepage": "https://github.com/zayono/zayono-php",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Zayono",
+            "email": "developers@zayono.com",
+            "homepage": "https://zayono.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/zayono/zayono-php/issues",
+        "source": "https://github.com/zayono/zayono-php",
+        "docs": "https://docs.zayono.com/sdks/php"
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.5",
+        "psr/http-client": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0",
+        "psr/log": "^1.1 || ^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zayono\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zayono\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-text"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
