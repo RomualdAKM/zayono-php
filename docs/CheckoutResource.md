@@ -14,7 +14,7 @@ $session = $zayono->checkout->create([
     'customer_email' => 'customer@example.com',
     'return_url'     => 'https://example.com/success',
     'cancel_url'     => 'https://example.com/cancel',
-    // Optional — overrides per-application default ('default' | 'abidjan' | 'cotonou')
+    // Optional, overrides per-application default ('default' | 'abidjan' | 'cotonou')
     // 'template' => 'abidjan',
 ]);
 

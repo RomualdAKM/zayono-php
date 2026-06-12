@@ -9,7 +9,7 @@ Every API error is mapped to a typed exception. They all extend `Zayono\Exceptio
 | `ValidationException`       | 422    | Server-side validation failed (`$e->errors`)       |
 | `RateLimitException`        | 429    | Rate limit exceeded (`$e->retryAfter`)             |
 | `ServerException`           | 5xx    | Upstream error after retries exhausted             |
-| `NetworkException`          | —      | Connect failure / DNS / timeout after retries      |
+| `NetworkException`          | none | Connect failure / DNS / timeout after retries      |
 | `ZayonoException`           | other  | Base class / catch-all                             |
 
 ## Common accessors

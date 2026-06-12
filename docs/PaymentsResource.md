@@ -15,7 +15,7 @@ $payment = $zayono->payments->create([
     'return_url'     => 'https://example.com/success',
     'cancel_url'     => 'https://example.com/cancel',
     'metadata'       => ['order_id' => 'ORD-1234'],
-    // Optional — auto-generated UUIDv4 if omitted:
+    // Optional, auto-generated UUIDv4 if omitted:
     // 'idempotency_key' => '019e5eaf-cb99-4351-a6d5-c219e28534db',
 ]);
 ```
